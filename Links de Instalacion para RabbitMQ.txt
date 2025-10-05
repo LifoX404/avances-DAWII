@@ -1,0 +1,5 @@
+Instalador de Erlang (necesario para el funcionamiento de RabbitMQ)
+https://www.erlang.org/downloads
+
+Instalador de RabbitMQ Server
+https://www.rabbitmq.com/docs/install-windows#installer
